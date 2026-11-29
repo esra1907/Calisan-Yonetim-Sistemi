@@ -32,7 +32,7 @@ Java kullanılarak geliştirilen, konsol tabanlı bir Çalışan Yönetim Sistem
 - Java
 - IntelliJ IDEA
 
-## Çalıştırma
+ÇALIŞTIRMA
 
 1. Projeyi bilgisayarınıza indirin veya klonlayın.
 2. Projeyi IntelliJ IDEA ile açın.
